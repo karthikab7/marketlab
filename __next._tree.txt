@@ -1,3 +1,3 @@
 :HL["/marketlab/_next/static/chunks/453dyy2x862rb.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"RMNtyFiBbLnTL-ph0BB6R","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"fCdFZbI-yi_w5TkEWVBtU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
